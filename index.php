@@ -8,37 +8,39 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Job Registration</h1>
-    <h3>Website Developer</h3>
-    <form action="core/handleForm.php" method="POST">
-        <label for="fname">First Name</label>
-        <input type="text" name="fname">
-        <br><br>
-        <label for="lname">Last Name</label>
-        <input type="text" name="lname">
-        <br><br>
-        <label for="gender">Gender</label>
-        <select name="gender">
-            <option value="---" selected>---</option>
-            <option value="male">Male</option>
-            <option value="female">Female</option>
-        </select>
-        <br><br>
-        <label for="course">Course</label>
-        <input type="text" name="course">
-        <br><br>
-        <label for="religion">Religion</label>
-        <input type="text" name="religion">
-        <br><br>
-        <label for="position">Desired Position</label>
-        <select name="position">
-            <option value="frontend">Front-End Developer</option>
-            <option value="backend">Back-End Developer</option>
-            <option value="fullstack">Full Stack Developer</option>
-        </select>
-        <br><br>
-        <input type="submit" value="Submit" name="registerBtn">
-    </form>
+    <div style="display: flex; flex-direction: column; align-items: center;">
+        <h1>Job Registration</h1>
+        <h3>Website Developer</h3>
+        <form action="core/handleForm.php" method="POST">
+            <label for="fname">First Name</label><br>
+            <input type="text" name="fname">
+            <br><br>
+            <label for="lname">Last Name</label><br>
+            <input type="text" name="lname">
+            <br><br>
+            <label for="gender">Gender</label><br>
+            <select name="gender">
+                <option value="---" selected>---</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <br><br>
+            <label for="course">Course</label><br>
+            <input type="text" name="course">
+            <br><br>
+            <label for="religion">Religion</label><br>
+            <input type="text" name="religion">
+            <br><br>
+            <label for="position">Desired Position</label><br>
+            <select name="position">
+                <option value="frontend">Front-End Developer</option>
+                <option value="backend">Back-End Developer</option>
+                <option value="fullstack">Full Stack Developer</option>
+            </select>
+            <br><br>
+            <input type="submit" value="Submit" name="registerBtn">
+        </form>
+    </div>
     <br><br><br><br>
     <?php session_start(); 
         // Fetching all data from the database
@@ -53,6 +55,7 @@
         
         if(!empty($data)){
             echo '
+        <div style="display: flex; flex-direction: column; align-items: center;">
         <table style="border-style: solid; border-width: 2px; margin-top: 10px; height: 50px;">
         <tr style="border-style: solid; border-width: 2px;">
             <th style="border-style: solid; border-width: 2px; padding: 5px;">ID</th>
@@ -64,7 +67,8 @@
             <th style="border-style: solid; border-width: 2px; padding: 5px;">Position</th>
             <th style="border-style: solid; border-width: 2px; padding: 5px;">Date Registered</th>
             <th style="border-style: solid; border-width: 2px; padding: 5px;">Action</th>
-        </tr>';
+        </tr>
+        </div>';
 
             foreach($data as $row){
                 echo '<tr>
@@ -84,11 +88,11 @@
 
             echo '
             </tr>
-            </table>';
+            </table><br><br>
+            <button><a href="core/unset.php" style="text-decoration: none; color: black;">Reset</a></button>
+            </div>';
         }
     ?>
     <br><br>
-
-    <button><a href="core/unset.php" style="text-decoration: none; color: black;">Reset</a></button>
 </body>
 </html>
