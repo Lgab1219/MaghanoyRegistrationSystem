@@ -15,7 +15,7 @@ require_once 'core/methods.php';
         $getUserById = getUserById($pdo, $_GET['reg_id']);
     ?>
     <h1>Job Registration</h1>
-    <h3>Website Developer</h3><br><br>
+    <h3>Delete User</h3><br><br>
     <h3 style="color: red;">Are you sure you want to delete this user?</h3>
     <p>Registered ID: <?php echo $getUserById['reg_id']; ?></p>
     <p>First Name: <?php echo $getUserById['fname']; ?></p>

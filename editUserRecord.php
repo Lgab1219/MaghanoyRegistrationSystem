@@ -15,7 +15,7 @@ require_once 'core/methods.php';
         $getUserById = getUserById($pdo, $_GET['reg_id']);
     ?>
     <h1>Job Registration</h1>
-    <h3>Website Developer</h3>
+    <h3>Edit User</h3>
     <form action="core/handleForm.php?reg_id=<?php echo $getUserById['reg_id']; ?>" method="POST">
         <label for="fname">First Name</label>
         <input type="text" name="fname" value="<?php echo $getUserById['fname']; ?>">

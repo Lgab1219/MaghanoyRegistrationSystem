@@ -17,5 +17,5 @@ if($executeQuery){
 }
 
 session_unset(); // Delete all session variables
-header('Location: ../index.php'); // Go back to homepage
+header('Location: ../index.php');
 ?>

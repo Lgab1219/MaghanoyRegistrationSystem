@@ -8,7 +8,7 @@ require_once 'methods.php';
 // Insert Button
 if(isset($_POST['registerBtn'])){
     
-    // Prepare variables
+    // Prepare variable
     $firstName = $_POST['fname'];
     $lastName = $_POST['lname'];
     $gender = $_POST['gender'];

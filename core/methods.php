@@ -1,7 +1,7 @@
 <?php 
 require_once 'dbConfig.php';
 
-// Fetching all data from the database
+// Fetching the data from the database
 function getAllUsers($pdo){
     $query = "SELECT * FROM registered";
     $statement = $pdo -> prepare($query);
